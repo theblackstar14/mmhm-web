@@ -8,7 +8,8 @@ servicios:
 resumen: >-
   Expediente técnico y proyecto de puesta en valor con recuperación de ambientes
   originales y nuevo programa arquitectónico.
-portada: ./logo-mxxodx5i.png
+portada: >-
+  ./bim-screenshot-estructuras-geometr-a-real-demo-2026-12-21t19-57-06-mxxw23sm.png
 fotos:
   - img: ./render-01.jpg
     fase: render
