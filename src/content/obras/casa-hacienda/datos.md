@@ -8,7 +8,7 @@ servicios:
 resumen: >-
   Expediente técnico y proyecto de puesta en valor con recuperación de ambientes
   originales y nuevo programa arquitectónico.
-portada: ./render-01.jpg
+portada: ./logo-mxxodx5i.png
 fotos:
   - img: ./render-01.jpg
     fase: render
