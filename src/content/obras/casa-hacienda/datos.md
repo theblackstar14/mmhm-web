@@ -12,6 +12,8 @@ portada: ./render-01.jpg
 fotos:
   - img: ./render-01.jpg
     fase: render
+  - img: ./doratta-logo-v2-mxxjsxn3.png
+    fase: durante
 cifras: []
 hicimos: []
 recorrido:
